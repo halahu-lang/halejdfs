@@ -1,21 +1,15 @@
 [
   {
     "name": "Sukebei Nyaa",
-    "id": "sukebei-nyaa-manual",
-    "version": "1.0.0",
+    "id": "sukebei-nyaa-custom",
+    "version": "1.0.1",
     "type": "torrent",
     "accuracy": "medium",
     "media": "sub",
     "languages": ["ALL"],
-    "url": "aHR0cHM6Ly9zdWtlYmVpLm55YWEuc2kv", 
+    "url": "aHR0cHM6Ly9zdWtlYmVpLm55YWEuc2kv",
     "icon": "https://sukebei.nyaa.si/static/favicon.png",
-    "code": "https://your-hosting-service.com/sukebei.js",
-    "options": {
-      "filter": {
-        "type": "string",
-        "description": "Filter (0: No filter, 1: No remakes, 2: Trusted only)",
-        "default": "0"
-      }
-    }
+    "update": "https://halahu-lang.github.io/halejdfs/index.json",
+    "code": "https://halahu-lang.github.io/halejdfs/sukebei.js"
   }
 ]
